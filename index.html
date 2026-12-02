@@ -257,8 +257,27 @@ body.rsvp-modal-open{overflow:hidden}
 /* Tight section joins: remove unintended blank bands between invitation, events, countdown and gallery */
 #invitation{padding-bottom:0!important;margin-bottom:0!important}
 #invitation>p{margin-bottom:10px!important}
-#invitation .invitation-divider{margin:0 auto 8px!important;font-size:30px;line-height:1.35;letter-spacing:8px;color:#bd9654}
-#schedule{padding-top:8px!important;margin-top:0!important}
+#invitation .invitation-divider{
+  display:block!important;
+  visibility:visible!important;
+  height:auto!important;
+  min-height:42px!important;
+  margin:14px auto 12px!important;
+  padding:0!important;
+  font-family:Georgia,serif!important;
+  font-size:30px!important;
+  line-height:42px!important;
+  letter-spacing:8px!important;
+  color:#bd9654!important;
+  opacity:1!important;
+}
+#invitation .invitation-divider::before{
+  content:"❧ ✿ ❧";
+  display:block;
+}
+#invitation .invitation-divider{font-size:0!important;letter-spacing:0!important}
+#invitation .invitation-divider::before{font-size:30px!important;letter-spacing:8px!important}
+#schedule{padding-top:12px!important;margin-top:0!important}
 #countdown-section{padding-bottom:0!important;margin-bottom:0!important}
 #gallery{padding-top:0!important;margin-top:0!important}
 /* Keep a small intentional breathing space without a large empty band */
